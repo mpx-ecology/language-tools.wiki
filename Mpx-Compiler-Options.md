@@ -1,0 +1,35 @@
+# Mpx Compiler Options 编译选项
+
+Mpx VS Code 插件支持读取 tsconfig.json 文件中的 `mpxCompilerOptions` 配置选项来实现更高级地自定义功能。
+
+`tsconfig.json` 示例：
+
+```diff
+{
+  "compilerOptions": {
+    "lib": ["esnext", "dom"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": true,
+    "allowJs": true,
+    "declaration": true,
+    "noEmit": true,
+    "jsx": "preserve",
+    "baseUrl": ".",
+  },
++ "mpxCompilerOptions": {
++   "optionsComponentCtor": ["createComponent", "createComponentNew"]
++   // ...
++ },
+  "include": ["**/*"]
+}
+```
+
+## optionsComponentCtor
+
+- **Type** : `string[]`
+- **Default** : ["createComponent"]
+
+选项式语法组件中，用于创建组件的默认方法，默认是用 `@mpxjs/core` 导入的 `createComponent`，如果有使用自定义的创建方法，比如自定义的 `createComponentNew`，可以通过该选项配置。
