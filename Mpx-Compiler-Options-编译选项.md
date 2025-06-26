@@ -1,6 +1,4 @@
-# Mpx Compiler Options 编译选项
-
-Mpx VS Code 插件支持读取 tsconfig.json 文件中的 `mpxCompilerOptions` 配置选项来实现更高级地自定义功能。
+Mpx VS Code 插件支持读取 tsconfig.json 文件中的 `mpxCompilerOptions` 编译配置选项来实现更高级地自定义功能。
 
 `tsconfig.json` 示例：
 
