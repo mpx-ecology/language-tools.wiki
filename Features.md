@@ -36,7 +36,7 @@
 >
 > 这里的 typescript 版本只会影响 VS Code 中 TS 功能，不会影响 CI/CD 中的 ts-loader 等功能（以 node_modules 版本为准）。
 
-## tsconfig 中支持 mpxCompilerOptions 选项
+## tsconfig 支持 mpxCompilerOptions 选项
 
 Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOptions` 编译配置选项来实现更高级地自定义功能。
 
@@ -44,7 +44,7 @@ Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOpti
 
 ## template 注释指令
 
-### \<!-- @mpx-ignore --\>
+### @mpx-ignore
 
 类似 `// @ts-ignore` 注释指令，可以忽略下一行 TS 报错。
 
@@ -57,7 +57,7 @@ Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOpti
 </template>
 ```
 
-### \<!-- @mpx-expect-error --\>
+### @mpx-expect-error
 
 类似 `// @ts-expect-error` 注释指令，可以临时忽略下一行 TS 报错。
 
@@ -76,7 +76,7 @@ Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOpti
 </template>
 ```
 
-### \<!-- @mpx-skip --\>
+### @mpx-skip
 
 `<!-- @mpx-skip -->` 注释指令，不仅可以忽略下一行 TS 报错，而且会跳过下一行代码的所有 TS 功能特性（类型推导、定义跳转等等）。请谨慎使用。
 
