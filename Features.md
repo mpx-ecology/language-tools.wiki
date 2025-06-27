@@ -1,26 +1,48 @@
 ## 功能概览
 
-| Feature                                 | New               |
+| Feature                                 | Status            |
 | ----------------------------------------| ----------------- |
 | 语法高亮                                 | ✅                |
 | SFC blocks 语言支持                      | ✅                |
 | Emmet 支持                              | ✅                |
+| 支持关联 tsconfig 配置                   | ✅                |
 | \<template\> 支持 TS 类型检查、补全提示... | ✅                |
 | \<template\> 支持定义跳转、查找参考引用    | ✅                |
 | \<template\> 样式类名跳转 \<style\>      | ✅                |
 | \<template\> 自定义组件跳转              | in Progress       |
-| \<script ts\> 支持关联 tsconfig 配置     | ✅                |
 | SFC blocks 编辑器视图拆分                | ✅                |
 | 原生组件标签及属性补全提示 (wx:xxx)        | ✅                |
 | 格式化 formatter                        | in Progress (60%) |
 
-## \<template\> TS 类型检查
+## TS 类型检查
 
 > [!NOTE]
 >
 > 完善中..
 
-## \<template\> 注释指令
+## 选择 typescript 版本
+
+打开 `.mpx` 文件时，底部状态栏提供了 mpx 快捷指令面板，包括打开 `tsconfig.json` 和选择 typescript 版本。
+
+类似 VS Code 中 `.ts` 文件，`.mpx`（`<script ts>`） 也支持选择 typescript 版本。通常在调试 TS 版本相关问题时可能用到此功能。
+
+<img width="750" alt="Snipaste_2025-06-27_15-21-04" src="https://github.com/user-attachments/assets/c5e316f1-b7e4-483e-acc5-583084a8351e" />
+
+可以选择 VS Code 内置 TS 版本 或者工作区版本（node_modules 中安装版本）：
+
+<img width="750" alt="Snipaste_2025-06-27_15-31-28" src="https://github.com/user-attachments/assets/65ee723d-42de-412e-9cec-9e318bd95490" />
+
+> [!TIP]
+>
+> 这里的 typescript 版本只会影响 VS Code 中 TS 功能，不会影响 CI/CD 中的 ts-loader 等功能（以 node_modules 版本为准）。
+
+## tsconfig 中支持 mpxCompilerOptions 选项
+
+Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOptions` 编译配置选项来实现更高级地自定义功能。
+
+详见：[Mpx Compiler Options](https://github.com/mpx-ecology/language-tools/wiki/Mpx-Compiler-Options)。
+
+## template 注释指令
 
 ### \<!-- @mpx-ignore --\>
 
@@ -68,4 +90,59 @@
   </view>
 </template>
 ```
+
+## template 标签和属性补全
+
+- 原生组件标签补全
+
+<img width="750" alt="标签补全" src="https://github.com/user-attachments/assets/a267d160-da98-4190-9682-6d16e43570c7" />
+
+- 模板指令/属性补全
+
+<img width="750" alt="属性补全" src="https://github.com/user-attachments/assets/4f59c03d-9dd7-4a68-bce8-9a31bb63ce7d" />
+
+## template 标签和属性 Hover
+
+- 原生组件标签 Hover
+
+<img width="750" alt="原生组件标签 Hover" src="https://github.com/user-attachments/assets/e68d76e0-1008-491e-9458-5747e29a1b9b" />
+
+- 模板指令/属性 Hover
+
+<img width="750" alt="模板指令/属性 Hover" src="https://github.com/user-attachments/assets/3591f467-8538-41c5-a6fa-ba38bea41722" />
+
+## SFC 编辑器视图拆分
+
+### 使用方式
+
+1. 打开 `.mpx` 文件后，点击右上角 Mpx 小图标：
+
+<img width="750" alt="SFC 编辑器视图拆分" src="https://github.com/user-attachments/assets/fe908f64-6664-45b3-867a-1cd24020650b" />
+
+2. VS Code 命令模式打开：
+  
+<img width="750" alt="Snipaste_2025-06-27_14-35-11" src="https://github.com/user-attachments/assets/7f7a8bbf-cb77-4506-b11c-01203fa6a104" />
+
+### 拆分效果
+
+- 默认是左右拆分布局：
+
+<img width="750" alt="左右拆分布局" src="https://github.com/user-attachments/assets/8fc8669d-a6b7-4896-aedc-fc391eff1fda" />
+
+- 点击 Mpx 拆分图标旁边的布局按钮，可以转换成上下拆分布局：
+
+<img width="750" alt="上下拆分布局" src="https://github.com/user-attachments/assets/854d5fa6-4f44-4350-89f7-19b1cb7385a3" />
+
+- 再次点击 Mpx 小图标即可关闭拆分效果。另外，如果想调整左右展示的模块，可以在 Mpx 插件设置中修改：
+
+<img width="750" alt="拆分设置" src="https://github.com/user-attachments/assets/e5f35903-2065-4020-a650-0494e6a009f0" />
+
+## 格式化 formatter
+
+`.mpx` 文件中右键选择格式化工具 -> 配置默认格式化工具
+
+<img width="750" alt="格式化 formatter" src="https://github.com/user-attachments/assets/4501e262-7c18-494f-9f60-9265b7a620ca" />
+
+旧版本插件中 <script> 模块格式化会统一缩进一个 `tab`，新版本中默认不会缩进并且可以自行配置是否缩进。
+<img width="750" alt="格式化设置" src="https://github.com/user-attachments/assets/7207d6fc-a335-458b-b5b9-ad14753c6697" />
 
