@@ -1,19 +1,23 @@
 ## 功能概览
 
-| Feature                                 | Status            |
-| ----------------------------------------| ----------------- |
-| 语法高亮                                 | ✅                |
-| SFC blocks 语言支持                      | ✅                |
-| Emmet 支持                              | ✅                |
-| 支持关联 tsconfig 配置                   | ✅                |
-| \<template\> 支持 TS 类型检查、补全提示... | ✅                |
-| \<template\> 支持定义跳转、查找参考引用    | ✅                |
-| \<template\> 样式类名跳转 \<style\>      | ✅                |
-| 原生组件标签、模板指令提示                 | ✅                |
-| \<template\> 原生组件属性补全、校验       | in Progress (50%) |
-| \<template\> 自定义组件跳转、属性校验      | in Progress      |
-| SFC blocks 编辑器视图拆分                | ✅                |
-| 格式化 formatter                        | in Progress (60%) |
+新版本插件功能特性与旧版本插件对比如下：
+
+| Feature                                    | Legacy | New               |
+| ------------------------------------------ | ------ | ----------------- |
+| 语法高亮                                   | ✅     | ✅                |
+| SFC blocks 语言支持                        | ✅     | ✅                |
+| Emmet 支持                                 | ✅     | ✅                |
+| \<template\> 原生组件标签及属性补全提示    | ✅     | ✅ (enhanced)     |
+| 格式化 formatter                           | ✅     | 60% (enhanced)    |
+| 关联 tsconfig 配置                         | ✅     | ✅ (enhanced)     |
+| 支持 Monorepo                              | ❌     | ✅                |
+| 支持选择 typescript 版本                   | ❌     | ✅                |
+| SFC 编辑器视图拆分                         | ❌     | ✅                |
+| \<template\> 支持 TS 类型检查、补全提示... | ❌     | ✅                |
+| \<template\> 支持定义跳转、查找参考引用    | ❌     | ✅                |
+| \<template\> 样式类名跳转 \<style\>        | ❌     | ✅                |
+| \<template\> 原生组件属性检查              | ❌     | in Progress (50%) |
+| \<template\> 自定义组件跳转、属性检查      | ❌     | in Progress       |
 
 ## TS 类型检查
 
