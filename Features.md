@@ -16,6 +16,7 @@
 | \<template\> 支持 TS 类型检查、补全提示... | ❌     | ✅                |
 | \<template\> 支持定义跳转、查找参考引用    | ❌     | ✅                |
 | \<template\> 样式类名跳转 \<style\>        | ❌     | ✅                |
+| \<template\> style 属性支持原生 CSS 补全提示 | ❌     | ✅                |
 | \<template\> 原生组件属性检查              | ❌     | in Progress (50%) |
 | \<template\> 自定义组件跳转、属性检查      | ❌     | in Progress       |
 
@@ -115,6 +116,18 @@ Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOpti
 - 模板指令/属性 Hover
 
 <img width="750" alt="模板指令/属性 Hover" src="https://github.com/user-attachments/assets/3591f467-8538-41c5-a6fa-ba38bea41722" />
+
+## template style 属性支持原生 CSS 补全提示 + Hover 展示
+
+> [!TIP]
+>
+> 此功能暂不支持包含任何 `{{xxx}}` 双花括号变量的 style 属性值，比如 `style="color: {{myColor}}"` 中此功能暂不可用。
+
+<img width="750" alt="Snipaste_2025-07-01_21-12-15" src="https://github.com/user-attachments/assets/48762989-c7a0-47b0-95cd-a2befa603126" />
+
+<img width="750" alt="Snipaste_2025-07-01_21-12-36" src="https://github.com/user-attachments/assets/acdf4b17-564e-4195-9f99-e86669fa0db7" />
+
+<img width="750" alt="Snipaste_2025-07-01_21-13-14" src="https://github.com/user-attachments/assets/a6e60024-d3eb-43da-8983-7b69fbaea178" />
 
 ## SFC 编辑器视图拆分
 
