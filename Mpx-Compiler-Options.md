@@ -46,3 +46,15 @@ Mpx VS Code 插件支持读取 tsconfig.json 文件中的 `mpxCompilerOptions` �
 - **Default** : `false`
 
 `true` 表示跳过 \<templaye\> 模块部分的类型检查、定义跳转等等 TS 功能，默认 `false` 不跳过。
+
+## templateGlobalDefs
+
+- **Type** : `string[]`
+- **Default** : `[]`
+
+为在 \<template\> 模板中使用的全局声明常量提供类型支持，比如编译注入的全局常量 `__version__` 并且在诸如 `global.d.ts` 全局声明文件中声明了该变量类型，那么在组件 \<templaye\> 模块中使用该变量时能够正确识别声明类型。
+
+> [!NOTE]
+>
+> - 如果未配置此选项，在**组合式组件** \<templaye\> 模块中使用全局声明常量，可能会报错提示找不到对应属性变量。
+> - 内置支持 Mpx 编译相关的 `__mpx_mode__`、`__mpx_env__` 全局常量，不用额外配置。
