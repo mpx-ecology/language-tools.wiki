@@ -1,4 +1,4 @@
-Mpx VS Code 插件支持读取 tsconfig.json 文件中的 `mpxCompilerOptions` 编译配置选项来实现更高级地自定义功能。
+Mpx VS Code 插件支持读取 tsconfig.json 文件中的 `mpxCompilerOptions` 编译配置选项来实现更高级地自定义功能。该配置选项只会用于插件使用，不会影响项目实际的编译时和运行时。
 
 `tsconfig.json` 示例：
 
@@ -52,7 +52,7 @@ Mpx VS Code 插件支持读取 tsconfig.json 文件中的 `mpxCompilerOptions` �
 - **Type** : `string[]`
 - **Default** : `[]`
 
-为在 \<template\> 模板中使用的全局声明常量提供类型支持，比如编译注入的全局常量 `__version__` 并且在诸如 `global.d.ts` 全局声明文件中声明了该变量类型，那么在组件 \<templaye\> 模块中使用该变量时能够正确识别声明类型。
+为在 \<template\> 模板中使用的全局声明常量提供类型支持，比如编译注入的全局常量 `__version__`，并且在诸如 `global.d.ts` 全局声明文件中声明了类型，那么在组件 \<templaye\> 模板中使用该变量时能够正确识别声明类型。
 
 > [!NOTE]
 >
