@@ -2,23 +2,23 @@
 
 新版本插件功能特性与旧版本插件对比如下：
 
-| Feature                                    | Legacy | New               |
-| ------------------------------------------ | ------ | ----------------- |
-| 语法高亮                                   | ✅     | ✅                |
-| SFC blocks 语言支持                        | ✅     | ✅                |
-| Emmet 支持                                 | ✅     | ✅                |
-| \<template\> 原生组件标签及属性补全提示    | ✅     | ✅ (enhanced)     |
-| 格式化 formatter                           | ✅     | 60% (enhanced)    |
-| 关联 tsconfig 配置                         | ✅     | ✅ (enhanced)     |
-| 支持 Monorepo                              | ❌     | ✅                |
-| 支持选择 typescript 版本                   | ❌     | ✅                |
-| SFC 编辑器视图拆分                         | ❌     | ✅                |
-| \<template\> 支持 TS 类型检查、补全提示... | ❌     | ✅                |
-| \<template\> 支持定义跳转、查找参考引用    | ❌     | ✅                |
-| \<template\> 样式类名跳转 \<style\>        | ❌     | ✅                |
+| Feature                                      | Legacy | New               |
+| -------------------------------------------- | ------ | ----------------- |
+| 语法高亮                                     | ✅     | ✅                |
+| SFC blocks 语言支持                          | ✅     | ✅                |
+| Emmet 支持                                   | ✅     | ✅                |
+| \<template\> 原生组件标签及属性补全提示      | ✅     | ✅ (enhanced)     |
+| 格式化 formatter                             | ✅     | ✅ (enhanced)     |
+| 关联 tsconfig 配置                           | ✅     | ✅ (enhanced)     |
+| 支持 Monorepo                                | ❌     | ✅                |
+| 支持选择 typescript 版本                     | ❌     | ✅                |
+| SFC 编辑器视图拆分                           | ❌     | ✅                |
+| \<template\> 支持 TS 类型检查、补全提示...   | ❌     | ✅                |
+| \<template\> 支持定义跳转、查找参考引用      | ❌     | ✅                |
+| \<template\> 样式类名跳转 \<style\>          | ❌     | ✅                |
 | \<template\> style 属性支持原生 CSS 补全提示 | ❌     | ✅                |
-| \<template\> 原生组件属性检查              | ❌     | in Progress (50%) |
-| \<template\> 自定义组件跳转、属性检查      | ❌     | in Progress       |
+| \<template\> 原生组件属性检查                | ❌     | ✅                |
+| \<template\> 自定义组件跳转、属性检查        | ❌     | in Progress (50%) |
 
 ## TS 类型检查
 
@@ -101,7 +101,11 @@ Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOpti
 
 - 原生组件标签补全
 
-<img width="750" alt="标签补全" src="https://github.com/user-attachments/assets/a267d160-da98-4190-9682-6d16e43570c7" />
+<img width="750" alt="原生组件标签补全" src="https://github.com/user-attachments/assets/a267d160-da98-4190-9682-6d16e43570c7" />
+
+- 自定义组件标签补全
+
+<img width="750" alt="自定义组件标签补全" alt="Snipaste_2025-07-11_21-26-44" src="https://github.com/user-attachments/assets/0c8b6d86-3963-4b5a-b575-85787fbff73e" />
 
 - 模板指令/属性补全
 
