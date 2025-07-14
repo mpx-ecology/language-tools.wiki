@@ -20,11 +20,19 @@
 | \<template\> 原生组件属性检查                | ❌     | ✅                |
 | \<template\> 自定义组件跳转、属性检查        | ❌     | in Progress (50%) |
 
-## TS 类型检查
-
 > [!NOTE]
->
-> 完善中..
+> 如果安装过 Mpx 两款历史就版本插件，右下角会出现“前往卸载”的提醒弹窗，请根据提示手动卸载或关闭就版本插件以避免潜在冲突。（如下图所示）
+> <details>
+> <summary>图片</summary>
+> <img width="551" alt="Snipaste_2025-06-24_11-03-56" src="https://github.com/user-attachments/assets/82a0813d-6aaf-4f0b-9f1e-53d4f65e22e3" />
+> </details>
+
+## 模板中的 TS 智能支持
+
+Mpx `<template>` 模板中的变量、组件属性等等支持 TS 类型提示和检查，在当前文件使用 `<script lang="ts">` 情况下，还会抛出错误的类型问题。
+在 `wx:for`、`wx:if` 等模板指令下还支持类型推导和收窄，复杂对象变量还支持属性智能补全等等，更多 TS 功能惊喜等待您的解锁～
+
+<img width="750" alt="模板中的类型提示" src="https://github.com/user-attachments/assets/be37292e-c792-4c0a-99b6-f7dba276fc8f" />
 
 ## 选择 typescript 版本
 
