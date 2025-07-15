@@ -29,7 +29,7 @@
 
 ## 模板中的 TS 智能提示
 
-Mpx `<template>` 模板中的变量支持 TS 类型提示、类型检查、自动补全、定义跳转等等 TS 相关功能，在当前文件使用 `<script lang="ts">` 情况下，还会抛出错误的类型问题。
+Mpx `<template>` 模板中的变量支持 TS 类型提示、类型检查、自动补全、定义跳转等等 TS 相关功能，在当前文件使用 `<script lang="ts">` 情况下，将会提供更加严谨地类型检查。
 
 <img width="750" alt="模板中的类型提示" src="https://github.com/user-attachments/assets/be37292e-c792-4c0a-99b6-f7dba276fc8f" />
 
