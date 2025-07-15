@@ -27,7 +27,7 @@
 > <img width="551" alt="Snipaste_2025-06-24_11-03-56" src="https://github.com/user-attachments/assets/82a0813d-6aaf-4f0b-9f1e-53d4f65e22e3" />
 > </details>
 
-## 模板中的 TS 智能支持
+## 模板中的 TS 智能提示
 
 Mpx `<template>` 模板中的变量支持 TS 类型提示、类型检查、自动补全、定义跳转等等 TS 相关功能，在当前文件使用 `<script lang="ts">` 情况下，还会抛出错误的类型问题。
 
