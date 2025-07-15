@@ -33,6 +33,8 @@ Mpx `<template>` 模板中的变量支持 TS 类型提示、类型检查、自�
 
 <img width="750" alt="模板中的类型提示" src="https://github.com/user-attachments/assets/be37292e-c792-4c0a-99b6-f7dba276fc8f" />
 
+<img width="750" alt="模板中的类型报错" src="https://github.com/user-attachments/assets/b5da54f5-101f-402c-893b-d4793b43da7d" />
+
 另外，在 `wx:for`、`wx:if` 等模板指令下还支持类型推导和收窄，复杂对象变量还支持属性智能补全等等，更多 TS 惊喜功能期待您的解锁～
 
 ## 选择 typescript 版本
