@@ -38,77 +38,6 @@ Mpx `<template>` 模板中的变量支持 TS 类型提示、类型检查、自�
 
 另外，在 `wx:for`、`wx:if` 等模板指令下还支持类型推导和收窄，复杂对象变量还支持属性智能补全等等，更多 TS 惊喜功能期待您的解锁～
 
-## 选择 typescript 版本
-
-打开 `.mpx` 文件时，底部状态栏提供了 mpx 快捷指令面板，包括打开 `tsconfig.json` 和选择 typescript 版本。
-
-类似 VS Code 中 `.ts` 文件，`.mpx`（`<script ts>`） 也支持选择 typescript 版本。通常在调试 TS 版本相关问题时可能用到此功能。
-
-<img width="750" alt="Snipaste_2025-06-27_15-21-04" src="https://github.com/user-attachments/assets/c5e316f1-b7e4-483e-acc5-583084a8351e" />
-
-可以选择 VS Code 内置 TS 版本 或者工作区版本（node_modules 中安装版本）：
-
-<img width="750" alt="Snipaste_2025-06-27_15-31-28" src="https://github.com/user-attachments/assets/65ee723d-42de-412e-9cec-9e318bd95490" />
-
-> [!TIP]
->
-> 这里的 typescript 版本只会影响 VS Code 中 TS 功能，不会影响 CI/CD 中的 ts-loader 等功能（以 node_modules 版本为准）。
-
-## tsconfig 支持 mpxCompilerOptions 选项
-
-Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOptions` 编译配置选项来实现更高级地自定义功能。
-
-详见：[Mpx Compiler Options](https://github.com/mpx-ecology/language-tools/wiki/Mpx-Compiler-Options)。
-
-## template 注释指令
-
-### @mpx-ignore
-
-类似 `// @ts-ignore` 注释指令，可以忽略下一行 TS 报错。
-
-```html
-<template>
-  <view>
-    <!-- @mpx-ignore -->
-    <Popup title="{{error_unknownProp}}" />
-  </view>
-</template>
-```
-
-### @mpx-expect-error
-
-类似 `// @ts-expect-error` 注释指令，可以临时忽略下一行 TS 报错。
-
-```html
-<template>
-  <view>
-    <view>
-      <!-- @mpx-expect-error -->
-      {{ error_unknownProp }}
-    </view>
-    <view>
-      <!-- @mpx-expect-error 多余的注释会触发报错 TS Error: Unused '@ts-expect-error' directive. -->
-      {{ knownProp }}
-    </view>>
-  </view>
-</template>
-```
-
-### @mpx-skip
-
-`<!-- @mpx-skip -->` 注释指令，不仅可以忽略下一行 TS 报错，而且会跳过下一行代码的所有 TS 功能特性（类型推导、定义跳转等等）。请谨慎使用。
-
-```html
-<template>
-  <view>
-    <!-- @mpx-skip -->
-    <view> {{ error_unknownProp }} </view>
-    <!-- @mpx-skip -->
-    <view> {{ knownProp }} </view>
-  </view>
-</template>
-```
-
 ## template 标签和属性补全
 
 - 原生组件标签补全
@@ -200,3 +129,73 @@ mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功�
 旧版本插件中 <script> 模块格式化会统一缩进一个 `tab`，新版本中默认不会缩进并且可以自行配置是否缩进。
 <img width="750" alt="格式化设置" src="https://github.com/user-attachments/assets/7207d6fc-a335-458b-b5b9-ad14753c6697" />
 
+## 选择 typescript 版本
+
+打开 `.mpx` 文件时，底部状态栏提供了 mpx 快捷指令面板，包括打开 `tsconfig.json` 和选择 typescript 版本。
+
+类似 VS Code 中 `.ts` 文件，`.mpx`（`<script ts>`） 也支持选择 typescript 版本。通常在调试 TS 版本相关问题时可能用到此功能。
+
+<img width="750" alt="Snipaste_2025-06-27_15-21-04" src="https://github.com/user-attachments/assets/c5e316f1-b7e4-483e-acc5-583084a8351e" />
+
+可以选择 VS Code 内置 TS 版本 或者工作区版本（node_modules 中安装版本）：
+
+<img width="750" alt="Snipaste_2025-06-27_15-31-28" src="https://github.com/user-attachments/assets/65ee723d-42de-412e-9cec-9e318bd95490" />
+
+> [!TIP]
+>
+> 这里的 typescript 版本只会影响 VS Code 中 TS 功能，不会影响 CI/CD 中的 ts-loader 等功能（以 node_modules 版本为准）。
+
+## tsconfig 支持 mpxCompilerOptions 选项
+
+Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOptions` 编译配置选项来实现更高级地自定义功能。
+
+详见：[Mpx Compiler Options](https://github.com/mpx-ecology/language-tools/wiki/Mpx-Compiler-Options)。
+
+## template 注释指令
+
+### @mpx-ignore
+
+类似 `// @ts-ignore` 注释指令，可以忽略下一行 TS 报错。
+
+```html
+<template>
+  <view>
+    <!-- @mpx-ignore -->
+    <Popup title="{{error_unknownProp}}" />
+  </view>
+</template>
+```
+
+### @mpx-expect-error
+
+类似 `// @ts-expect-error` 注释指令，可以临时忽略下一行 TS 报错。
+
+```html
+<template>
+  <view>
+    <view>
+      <!-- @mpx-expect-error -->
+      {{ error_unknownProp }}
+    </view>
+    <view>
+      <!-- @mpx-expect-error 多余的注释会触发报错 TS Error: Unused '@ts-expect-error' directive. -->
+      {{ knownProp }}
+    </view>>
+  </view>
+</template>
+```
+
+### @mpx-skip
+
+`<!-- @mpx-skip -->` 注释指令，不仅可以忽略下一行 TS 报错，而且会跳过下一行代码的所有 TS 功能特性（类型推导、定义跳转等等）。请谨慎使用。
+
+```html
+<template>
+  <view>
+    <!-- @mpx-skip -->
+    <view> {{ error_unknownProp }} </view>
+    <!-- @mpx-skip -->
+    <view> {{ knownProp }} </view>
+  </view>
+</template>
+```
