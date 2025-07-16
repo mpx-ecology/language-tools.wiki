@@ -144,6 +144,26 @@ Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOpti
 
 <img width="750" alt="Snipaste_2025-07-01_21-13-14" src="https://github.com/user-attachments/assets/a6e60024-d3eb-43da-8983-7b69fbaea178" />
 
+## template 自定义组件支持跳转
+
+同时也支持多种可能的开源跳转：
+
+<img width="750" alt="template 自定义组件支持跳转9" src="https://github.com/user-attachments/assets/e09b2db6-31f5-4f5d-99ae-c23640f5fce7" />
+
+## json 模块支持路径跳转
+
+<img width="750" alt="json 模块支持路径跳转" src="https://github.com/user-attachments/assets/d3eb5ef6-c617-45a3-8465-96281e501e8e" />
+
+## json 模块路径正确性校验
+
+
+
+## `<script type="application/json>` 模块支持 mpx-json schema 
+
+mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功能
+
+<img width="750" alt="mpx-json-schema" src="https://github.com/user-attachments/assets/c9f13989-eb07-45d8-b03c-00512cfec772" />
+
 ## SFC 编辑器视图拆分
 
 ### 使用方式
