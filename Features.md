@@ -2,23 +2,24 @@
 
 新版本插件功能特性与旧版本插件对比如下：
 
-| Feature                                      | Legacy | New               |
-| -------------------------------------------- | ------ | ----------------- |
-| 语法高亮                                     | ✅     | ✅                |
-| SFC blocks 语言支持                          | ✅     | ✅                |
-| Emmet 支持                                   | ✅     | ✅                |
-| \<template\> 原生组件标签及属性补全提示      | ✅     | ✅ (enhanced)     |
-| 格式化 formatter                             | ✅     | ✅ (enhanced)     |
-| 关联 tsconfig 配置                           | ✅     | ✅ (enhanced)     |
-| 支持 Monorepo                                | ❌     | ✅                |
-| 支持选择 typescript 版本                     | ❌     | ✅                |
-| SFC 编辑器视图拆分                           | ❌     | ✅                |
-| \<template\> 支持 TS 类型检查、补全提示...   | ❌     | ✅                |
-| \<template\> 支持定义跳转、查找参考引用      | ❌     | ✅                |
-| \<template\> 样式类名跳转 \<style\>          | ❌     | ✅                |
-| \<template\> style 属性支持原生 CSS 补全提示 | ❌     | ✅                |
-| \<template\> 原生组件属性检查                | ❌     | ✅                |
-| \<template\> 自定义组件跳转、属性检查        | ❌     | in Progress (50%) |
+| Feature                                      | Legacy | New           |
+| -------------------------------------------- | ------ | ------------- |
+| 语法高亮                                     | ✅     | ✅            |
+| SFC blocks 语言支持                          | ✅     | ✅            |
+| Emmet 支持                                   | ✅     | ✅            |
+| \<template\> 原生组件标签及属性补全提示      | ✅     | ✅ (enhanced) |
+| 格式化 formatter                             | ✅     | ✅ (enhanced) |
+| 关联 tsconfig 配置                           | ✅     | ✅ (enhanced) |
+| 支持 Monorepo                                | ❌     | ✅            |
+| 支持选择 typescript 版本                     | ❌     | ✅            |
+| SFC 编辑器视图拆分                           | ❌     | ✅            |
+| \<template\> 支持 TS 类型检查、补全提示...   | ❌     | ✅            |
+| \<template\> 支持定义跳转、查找参考引用      | ❌     | ✅            |
+| \<template\> 样式类名跳转 \<style\>          | ❌     | ✅            |
+| \<template\> style 属性支持原生 CSS 补全提示 | ❌     | ✅            |
+| \<template\> 原生组件属性检查                | ❌     | ✅            |
+| \<template\> 自定义组件跳转                  | ❌     | ✅            |
+| \<json\> mpx json 语法 schema 支持           | ❌     | ✅            |
 
 > [!NOTE]
 > 如果安装过 Mpx 两款历史就版本插件，右下角会出现“前往卸载”的提醒弹窗，请根据提示手动卸载或关闭就版本插件以避免潜在冲突。（如下图所示）
@@ -156,7 +157,7 @@ Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOpti
 
 ## json 模块路径正确性校验
 
-
+<img width="750" alt="json 模块路径正确性校验" src="https://github.com/user-attachments/assets/46314a99-5eba-4f6c-8d13-cdbca8788fe3" />
 
 ## `<script type="application/json>` 模块支持 mpx-json schema 
 
