@@ -7,8 +7,9 @@
 | 语法高亮                                     | ✅     | ✅            |
 | SFC blocks 语言支持                          | ✅     | ✅            |
 | Emmet 支持                                   | ✅     | ✅            |
-| \<template\> 原生组件标签及属性补全提示      | ✅     | ✅ (enhanced) |
+| 代码片段 snippets                            | ✅     | ✅ (enhanced) |
 | 格式化 formatter                             | ✅     | ✅ (enhanced) |
+| \<template\> 原生组件标签及属性补全提示      | ✅     | ✅ (enhanced) |
 | 关联 tsconfig 配置                           | ✅     | ✅ (enhanced) |
 | 支持 Monorepo                                | ❌     | ✅            |
 | 支持选择 typescript 版本                     | ❌     | ✅            |
@@ -28,7 +29,7 @@
 > <img width="551" alt="Snipaste_2025-06-24_11-03-56" src="https://github.com/user-attachments/assets/82a0813d-6aaf-4f0b-9f1e-53d4f65e22e3" />
 > </details>
 
-## 模板中的 TS 智能提示
+## template 模板中的 TS 智能提示
 
 Mpx `<template>` 模板中的变量支持 TS 类型提示、类型检查、自动补全、定义跳转等等 TS 相关功能，在当前文件使用 `<script lang="ts">` 情况下，将会提供更加严谨地类型检查。
 
@@ -119,6 +120,12 @@ mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功�
 - 再次点击 Mpx 小图标即可关闭拆分效果。另外，如果想调整左右展示的模块，可以在 Mpx 插件设置中修改：
 
 <img width="750" alt="拆分设置" src="https://github.com/user-attachments/assets/e5f35903-2065-4020-a650-0494e6a009f0" />
+
+## 代码片段 snippets
+
+支持快速使用预定义的 Mpx 代码片段模板 snippets。当然，用户也可以基于 [VS Code snippets](https://code.visualstudio.com/docs/editing/userdefinedsnippets#_create-your-own-snippets) 功能自行配置代码片段。
+
+<img width="750" alt="代码片段 snippets" src="https://github.com/user-attachments/assets/f7abb56d-9c91-43e1-bee3-5c599efc3b66" />
 
 ## 格式化 formatter
 
