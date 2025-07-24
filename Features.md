@@ -95,6 +95,40 @@ mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功�
 
 <img width="750" alt="mpx-json-schema" src="https://github.com/user-attachments/assets/c9f13989-eb07-45d8-b03c-00512cfec772" />
 
+## 代码片段 snippets
+
+支持快速使用预定义的 Mpx 代码片段模板 snippets。当然，用户也可以基于 [VS Code snippets](https://code.visualstudio.com/docs/editing/userdefinedsnippets#_create-your-own-snippets) 功能自行配置代码片段。
+
+<img width="750" alt="代码片段 snippets" src="https://github.com/user-attachments/assets/f7abb56d-9c91-43e1-bee3-5c599efc3b66" />
+
+## 格式化 formatter
+
+`.mpx` 文件中右键选择格式化工具 -> 配置默认格式化工具
+
+<img width="750" alt="格式化 formatter" src="https://github.com/user-attachments/assets/4501e262-7c18-494f-9f60-9265b7a620ca" />
+
+### 模块级缩进
+
+旧版本插件中 <script> 模块格式化会统一缩进一个 `tab`，新版本中默认不会缩进并且可以自行配置某个模块是否缩进。
+
+<img width="750" alt="格式化设置" src="https://github.com/user-attachments/assets/7207d6fc-a335-458b-b5b9-ad14753c6697" />
+
+### template 格式化
+
+- `template` 采用 VS Code 内置的 HTML 插件提供的格式化能力，我们在 Mpx 插件配置中提供了两个常用的选项（优先级高于 HTML 选项配置）。
+- 其他更多 HTML 格式化选项请参考内置 HTML 插件提供的 format [格式化选项](https://code.visualstudio.com/docs/languages/html#_formatting)。
+
+<img width="750" alt="template 格式化配置" src="https://github.com/user-attachments/assets/fa7441ce-51f5-4540-92e1-8f72467fe094" />
+
+### style 格式化
+
+- `CSS`, `SCSS`, `Less`, `postcss` 均是采用 VS Code 内置的 CSS 插件提供的格式化能力。更多格式化选项请参考内置 CSS 插件提供的 format [格式化选项](https://code.visualstudio.com/docs/languages/css#_formatting)。
+
+
+- `Stylus` 由于 CSS 插件不支持，所以我们采用开源 [Stylus Supremacy](https://thisismanta.github.io/stylus-supremacy) 工具进行格式化。更多格式化选项请参考 Stylus Supremacy [格式化选项](https://thisismanta.github.io/stylus-supremacy/#options)。
+
+<img width="750" alt="Stylus 格式化配置" src="https://github.com/user-attachments/assets/5d361e69-8c7f-4a90-95f2-276d27415473" />
+
 ## SFC 编辑器视图拆分
 
 ### 使用方式
@@ -120,21 +154,6 @@ mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功�
 - 再次点击 Mpx 小图标即可关闭拆分效果。另外，如果想调整左右展示的模块，可以在 Mpx 插件设置中修改：
 
 <img width="750" alt="拆分设置" src="https://github.com/user-attachments/assets/e5f35903-2065-4020-a650-0494e6a009f0" />
-
-## 代码片段 snippets
-
-支持快速使用预定义的 Mpx 代码片段模板 snippets。当然，用户也可以基于 [VS Code snippets](https://code.visualstudio.com/docs/editing/userdefinedsnippets#_create-your-own-snippets) 功能自行配置代码片段。
-
-<img width="750" alt="代码片段 snippets" src="https://github.com/user-attachments/assets/f7abb56d-9c91-43e1-bee3-5c599efc3b66" />
-
-## 格式化 formatter
-
-`.mpx` 文件中右键选择格式化工具 -> 配置默认格式化工具
-
-<img width="750" alt="格式化 formatter" src="https://github.com/user-attachments/assets/4501e262-7c18-494f-9f60-9265b7a620ca" />
-
-旧版本插件中 <script> 模块格式化会统一缩进一个 `tab`，新版本中默认不会缩进并且可以自行配置是否缩进。
-<img width="750" alt="格式化设置" src="https://github.com/user-attachments/assets/7207d6fc-a335-458b-b5b9-ad14753c6697" />
 
 ## 选择 typescript 版本
 
