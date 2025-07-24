@@ -120,6 +120,10 @@ mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功�
 
 <img width="750" alt="template 格式化配置" src="https://github.com/user-attachments/assets/fa7441ce-51f5-4540-92e1-8f72467fe094" />
 
+### script 格式化
+
+- `TS`, `JS` 均是采用 VS Code 内置的 Typescript 插件提供的格式化能力。更多格式化选项请参考内置 Typescript 插件提供的 format [格式化选项](https://code.visualstudio.com/docs/languages/typescript#_formatting)。
+
 ### style 格式化
 
 - `CSS`, `SCSS`, `Less`, `postcss` 均是采用 VS Code 内置的 CSS 插件提供的格式化能力。更多格式化选项请参考内置 CSS 插件提供的 format [格式化选项](https://code.visualstudio.com/docs/languages/css#_formatting)。
