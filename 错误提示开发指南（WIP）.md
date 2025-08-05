@@ -13,7 +13,7 @@
 - 模板错误收集方法：[`createMpxCompilerError`](https://github.com/mpx-ecology/language-tools/blob/01c6ad3ac38353ae83605bfd77dbcfbe05d35f75/packages/language-core/src/utils/errors.ts#L7)
 - [具体使用示例](https://github.com/mpx-ecology/language-tools/blob/01c6ad3ac38353ae83605bfd77dbcfbe05d35f75/packages/language-core/src/utils/transformMpxTemplate.ts#L506)：如果 `wx:for` 双括号表达式前后包含空格（会导致编译时错误），应当错误提示。
 
-Done & Todo：
+done & todo：
 
 - [x] `wx:for` 双括号表达式前后不应该包含空格，否则会导致编译时错误
 - [ ] `wx:elif` `wx:else` 在 `wx:if` 之前使用 ..
@@ -28,7 +28,7 @@ Done & Todo：
 
 关于样式部分的限制提示，比如输出 RN 端的选择器和样式限制，目前是缺失的。
 
-TODO：
+todo：
 
 - [ ] 解析 style 源码根据 AST 遍历收集。
 
