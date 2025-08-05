@@ -1,6 +1,8 @@
-> [!note]
+> [!important]
 >
 > 本文章用于指导插件开发贡献者如何实现定制化的错误提示。完整的实现链路不在此赘述，主要描述需要修改和关注的部分源码。
+
+开始前，开发者需要先阅读本仓库 [贡献指南](https://github.com/mpx-ecology/language-tools/blob/main/CONTRIBUTING.md)。
 
 ## `<template>`
 
@@ -11,11 +13,13 @@
 语法层面报错提示依赖编译时的错误收集，目前已经封装了错误收集方法，在 AST 编译转换过程中使用该方法进行错误收集即可，收集后会自动根据错误信息（包含位置信息）进行错误提示。参考如下源码。
 
 - 模板错误收集方法：[`createMpxCompilerError`](https://github.com/mpx-ecology/language-tools/blob/01c6ad3ac38353ae83605bfd77dbcfbe05d35f75/packages/language-core/src/utils/errors.ts#L7)
-- [具体使用示例](https://github.com/mpx-ecology/language-tools/blob/01c6ad3ac38353ae83605bfd77dbcfbe05d35f75/packages/language-core/src/utils/transformMpxTemplate.ts#L506)：如果 `wx:for` 双括号表达式前后包含空格（会导致编译时错误），应当错误提示。
+- [具体使用示例](https://github.com/mpx-ecology/language-tools/blob/01c6ad3ac38353ae83605bfd77dbcfbe05d35f75/packages/language-core/src/utils/transformMpxTemplate.ts#L506)：如果 `wx:for`、`wx:if` 双括号表达式前后包含空格（会导致编译时错误），应当错误提示。
+- 错误码 [`MpxErrorCodes`](https://github.com/mpx-ecology/language-tools/blob/01c6ad3ac38353ae83605bfd77dbcfbe05d35f75/packages/language-core/src/utils/errors.ts#L19)
+- 错误码对应的错误提示信息 [`mpxErrorMessages`](https://github.com/mpx-ecology/language-tools/blob/01c6ad3ac38353ae83605bfd77dbcfbe05d35f75/packages/language-core/src/utils/errors.ts#L28)
 
 done & todo：
 
-- [x] `wx:for` 双括号表达式前后不应该包含空格，否则会导致编译时错误
+- [x] `wx:for`、`wx:if` 双括号表达式前后不应该包含空格，否则会导致编译时错误
 - [ ] `wx:elif` `wx:else` 在 `wx:if` 之前使用 ..
 
 ### 属性类型
