@@ -124,9 +124,9 @@ mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功�
 
 - `JS/JS` 默认采用 VS Code 内置的 Typescript 插件提供的格式化能力。更多格式化选项请参考内置 Typescript 插件提供的 format [格式化选项](https://code.visualstudio.com/docs/languages/typescript#_formatting)。
 
-- 另外，我们还提供使用 `Prettier` 格式化 `JS/TS` 选项（如下图所示），默认关闭。注意，开启此选项后，需要保证项目依赖中存在 `prettier` 安装包才会生效。
+- 另外，我们还提供使用 `Prettier` 格式化 `JS/TS` 选项（如下图所示），默认关闭。开启后，会自动读取项目中的 [Prettier 配置文件](https://prettier.io/docs/configuration)。注意，开启此选项后，需要保证项目依赖中存在 `prettier` 安装包才会生效。
 
-<img width="750" alt="script prettier 格式化配置" src="https://github.com/user-attachments/assets/841368c9-608e-4dd0-a89f-b482e2b4e91d" />
+<img width="750" alt="script prettier 格式化配置" src="https://github.com/user-attachments/assets/30ac5733-bdb2-430a-8356-ab963dc5041a" />
 
 ### style 格式化
 
