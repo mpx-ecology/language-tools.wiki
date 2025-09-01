@@ -126,7 +126,7 @@ mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功�
 
 - 另外，我们还提供使用 `Prettier` 格式化 `JS/TS` 选项（如下图所示），默认关闭。注意，开启此选项后，需要保证项目依赖中存在 `prettier` 安装包才会生效。
 
-<img width="750" height="589" alt="script prettier 格式化配置" src="https://github.com/user-attachments/assets/841368c9-608e-4dd0-a89f-b482e2b4e91d" />
+<img width="750" alt="script prettier 格式化配置" src="https://github.com/user-attachments/assets/841368c9-608e-4dd0-a89f-b482e2b4e91d" />
 
 ### style 格式化
 
