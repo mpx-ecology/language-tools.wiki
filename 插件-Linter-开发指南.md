@@ -42,11 +42,8 @@ interface MpxIcon {
 
 ## `<style>`
 
-关于样式部分的限制提示，比如输出 RN 端的选择器和样式限制，目前是缺失的。
-
-TODO
-
-- [ ] 解析 style 源码根据 AST 遍历收集。
+- `<style>` 部分语法 Linter 依赖内置的 `CSS/SASS/Less` 语法检测。
+- 未来会考虑增加输出 RN 端的选择器和样式限制。
 
 ## `<json>`
 
