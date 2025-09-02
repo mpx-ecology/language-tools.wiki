@@ -17,27 +17,35 @@
 - 错误码 [`MpxErrorCodes`](https://github.com/mpx-ecology/language-tools/blob/01c6ad3ac38353ae83605bfd77dbcfbe05d35f75/packages/language-core/src/utils/errors.ts#L19)
 - 错误码对应的错误提示信息 [`mpxErrorMessages`](https://github.com/mpx-ecology/language-tools/blob/01c6ad3ac38353ae83605bfd77dbcfbe05d35f75/packages/language-core/src/utils/errors.ts#L28)
 
-done & todo：
+### 原生组件属性类型校验
 
-- [x] `wx:for`、`wx:if` 双括号表达式前后不应该包含空格，否则会导致编译时错误
-- [ ] `wx:elif` `wx:else` 在 `wx:if` 之前使用 ..
+内置支持的原生组件的 TS 类型在文件 [`nativeComponentsTypes_refer.ts`](https://github.com/mpx-ecology/language-tools/blob/main/packages/language-core/src/codegen/globalTypes/nativeComponentsTypes_refer.ts) 中声明定义，比如：
 
-### 属性类型
+```ts
+// packages/language-core/src/codegen/globalTypes/nativeComponentsTypes_refer.ts
+interface MpxIcon {
+  type: string
+  size?: number | string
+  color?: string
+}
+```
 
-这部分链路已经打通，后续按照现有模板补充完善组件属性类型。
+其中必填的属性比如 `type` 如果缺失，会提示 TS 错误，属性类型不符合定义也会报错提示。比如：
 
-- [`nativeComponentsTypes_refer.ts`](https://github.com/mpx-ecology/language-tools/blob/main/packages/language-core/src/codegen/globalTypes/nativeComponentsTypes_refer.ts)
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/a131d79a-ec5d-437d-9d5d-b96b1ac5a598" />
+
+> [!NOTE]
+>
+>目前文件中定义的属性类型参考自微信小程序官方文档，如果后续 Mpx 有组件属性变更或者新增组件需要同步更新这里的类型。
 
 ## `<style>`
 
 关于样式部分的限制提示，比如输出 RN 端的选择器和样式限制，目前是缺失的。
 
-todo：
+TODO
 
 - [ ] 解析 style 源码根据 AST 遍历收集。
 
 ## `<json>`
 
-`<script type="application/json">` 部分依靠自定义的 JSON Schema 进行 Lint 检测，后续需要的话可以进一步结合 AST 编译转换进行错误收集。
-
-- [`mpxJsonSchema`](https://github.com/mpx-ecology/language-tools/blob/main/packages/language-service/src/data/mpxJsonSchema.ts)
+`<script type="application/json">` 目前依赖自定义的 [JSON Schema](https://github.com/mpx-ecology/language-tools/blob/main/packages/language-service/src/data/mpxJsonSchema.ts) 进行 Lint 检测提示。包括 hover 文案、属性提示补全、属性 value 类型等等。
