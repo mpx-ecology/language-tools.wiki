@@ -1,6 +1,6 @@
 > [!important]
 >
-> 本文章用于指导插件开发贡献者如何实现定制化的错误提示。完整的实现链路不在此赘述，主要描述需要修改和关注的部分源码。
+> 文档用于指导开发贡献者如何开发 Mpx 插件 Linter 错误提示功能。
 
 开始前，开发者需要先阅读本仓库 [贡献指南](https://github.com/mpx-ecology/language-tools/blob/main/CONTRIBUTING.md)。
 
@@ -30,9 +30,11 @@ interface MpxIcon {
 }
 ```
 
-其中必填的属性比如 `type` 如果缺失，会提示 TS 错误，属性类型不符合定义也会报错提示。比如：
+其中必填的属性比如 `type` 如果缺失，会提示 TS 错误，如下图所示。属性类型不符合定义也会报错提示。
 
 <img width="750" alt="image" src="https://github.com/user-attachments/assets/a131d79a-ec5d-437d-9d5d-b96b1ac5a598" />
+
+注意：必填属性如果在输出不同端有差异时应当取更宽松的要求。比如某个属性在 RN 段要求必填，但是其他端非必填时，类型应当为可选，防止输出其他端意外错误提示。
 
 > [!NOTE]
 >
