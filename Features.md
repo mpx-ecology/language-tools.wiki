@@ -115,10 +115,10 @@ mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功�
 
 ### template 格式化
 
-- `template` 采用 VS Code 内置的 HTML 插件提供的格式化能力，我们在 Mpx 插件配置中提供了两个常用的选项（优先级高于 HTML 选项配置）。
+- `template` 采用 VS Code 内置的 HTML 插件提供的格式化能力，我们在 Mpx 插件配置中提供了额外的个性化配置选项（优先级高于 HTML 选项配置）。
 - 其他更多 HTML 格式化选项请参考内置 HTML 插件提供的 format [格式化选项](https://code.visualstudio.com/docs/languages/html#_formatting)。
 
-<img width="750" alt="template 格式化配置" src="https://github.com/user-attachments/assets/fa7441ce-51f5-4540-92e1-8f72467fe094" />
+<img width="750" alt="template 格式化配置" src="https://github.com/user-attachments/assets/db7a1ab8-5137-44fa-a9cc-561aff25d357" />
 
 ### script 格式化
 
