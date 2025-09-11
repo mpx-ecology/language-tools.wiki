@@ -121,7 +121,7 @@ mpx-json schema 为 json 提供自动补全、hover 提示、类型校验等功�
 
 - 另外，我们还提供使用 `Prettier` 格式化 `<template>` 选项（如下图所示），默认关闭。开启后，会自动读取项目中的 [Prettier 配置文件](https://prettier.io/docs/configuration)。注意，开启此选项后，需要保证项目依赖中存在 `prettier` 安装包才会生效。
 
-<img width="750" alt="template prettier 格式化配置" src="https://github.com/user-attachments/assets/6c1ed05f-a5db-41ce-9698-502726963464" />
+<img width="750" alt="template prettier 格式化配置" src="https://github.com/user-attachments/assets/22119e43-ff0f-48e2-8761-ecd4d4765fa0" />
 
 ### script 格式化
 
