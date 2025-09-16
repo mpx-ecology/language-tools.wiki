@@ -20,6 +20,7 @@
 | \<template\> style 属性支持原生 CSS 补全提示 | ❌     | ✅            |
 | \<template\> 原生组件属性检查                | ❌     | ✅            |
 | \<template\> 自定义组件跳转                  | ❌     | ✅            |
+| \<template\> `{{}}` 内插值代码高亮显示       | ❌     | ✅            |
 | \<json\> mpx json 语法 schema 支持           | ❌     | ✅            |
 
 > [!NOTE]
@@ -236,3 +237,14 @@ Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOpti
   </view>
 </template>
 ```
+
+### \<template\> `{{}}` 内插值代码高亮显示
+
+借鉴 Vue 插值代码高亮功能。
+
+<img width="750" alt="Snipaste_2025-09-16_19-51-29" src="https://github.com/user-attachments/assets/1d1b2236-ca0f-4df8-a621-87377417abc8" />
+
+此功能默认打开，可在设置中手动关闭。
+
+<img width="750" alt="Snipaste_2025-09-16_19-54-28" src="https://github.com/user-attachments/assets/ec346b0f-ab71-4a8f-b9f8-763ff4c420c9" />
+
