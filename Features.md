@@ -82,6 +82,16 @@ Mpx `<template>` 模板中的变量支持 TS 类型提示、类型检查、自�
 
 <img width="750" alt="template 自定义组件支持跳转9" src="https://github.com/user-attachments/assets/e09b2db6-31f5-4f5d-99ae-c23640f5fce7" />
 
+## \<template\> `{{}}` 内插值代码高亮显示
+
+借鉴 Vue 插值代码高亮功能。
+
+<img width="750" alt="Snipaste_2025-09-16_19-51-29" src="https://github.com/user-attachments/assets/1d1b2236-ca0f-4df8-a621-87377417abc8" />
+
+此功能默认打开，可在设置中手动关闭。
+
+<img width="750" alt="Snipaste_2025-09-16_19-54-28" src="https://github.com/user-attachments/assets/ec346b0f-ab71-4a8f-b9f8-763ff4c420c9" />
+
 ## json 模块支持路径跳转
 
 <img width="750" alt="json 模块支持路径跳转" src="https://github.com/user-attachments/assets/d3eb5ef6-c617-45a3-8465-96281e501e8e" />
@@ -237,14 +247,3 @@ Mpx VS Code 插件支持读取 tsconfig.json 配置文件中的 `mpxCompilerOpti
   </view>
 </template>
 ```
-
-### \<template\> `{{}}` 内插值代码高亮显示
-
-借鉴 Vue 插值代码高亮功能。
-
-<img width="750" alt="Snipaste_2025-09-16_19-51-29" src="https://github.com/user-attachments/assets/1d1b2236-ca0f-4df8-a621-87377417abc8" />
-
-此功能默认打开，可在设置中手动关闭。
-
-<img width="750" alt="Snipaste_2025-09-16_19-54-28" src="https://github.com/user-attachments/assets/ec346b0f-ab71-4a8f-b9f8-763ff4c420c9" />
-
